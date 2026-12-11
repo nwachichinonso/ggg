@@ -1,0 +1,75 @@
+{
+    "redirects": {
+        "72998e241510f04bd89b54ed84181b601ca4c4e4bc33b94f5ceeceebadd670cf": {
+            "created": 1741562034,
+            "status": "waiting"
+        },
+        "c7af96bdf4610bbc9a7c65f46924984363c25650253b73af049870e28cab4eaf": {
+            "created": 1741562249,
+            "status": "waiting"
+        },
+        "7233590194c14cad9717ae70d47dd2edddc1f3a79526cbb525ac32c4c205acdd": {
+            "created": 1741591043,
+            "status": "waiting"
+        },
+        "1efe7768091501dfd3b05a5f79c4ffd0b5651124356a84126be20dfadb8d2767": {
+            "created": 1742150184,
+            "status": "waiting"
+        },
+        "5926044e4edf40c4f09be3e24c17bf31be70a4c86e3b8a057e734f531e25778d": {
+            "created": 1742150348,
+            "status": "waiting"
+        },
+        "8f2eeff54e949f9c9109e66c3c0650db1637f7a4940c3cd7fb8b7b684ae323f8": {
+            "created": 1742199178,
+            "status": "waiting"
+        },
+        "5783e6bf47bea934a0f84f6ddf4405b044e75703828614876026997b2f6581ee": {
+            "created": 1742199696,
+            "status": "waiting"
+        },
+        "30f85e32ce4b8acb02ef99708aa08bc742e4725ec04772bf36f9c916ada2727f": {
+            "status": "ready",
+            "redirect_url": "auth.php?id=30f85e32ce4b8acb02ef99708aa08bc742e4725ec04772bf36f9c916ada2727f",
+            "updated": 1742204143
+        },
+        "9a2a3362416e56c6c866b0a72f0bd1c8d8d93b1ff79d18433e050be6544fe946": {
+            "status": "pending",
+            "created": 1742204458
+        },
+        "7757341b2749dec49c81a22c7f3e0e5969a2fed46bec3c134a3a4f20865a5a23": {
+            "status": "pending",
+            "created": 1742204538
+        },
+        "462ce176d0ac152cb13dc3f0aa6457cd17aea3f3cd94df7b67d9b0a7acff669e": {
+            "status": "pending",
+            "created": 1742204682
+        },
+        "c8ffabbc49d745d790616852662d7b0912eae4c88d131165b7c3285b04132627": {
+            "status": "pending",
+            "created": 1742208613
+        },
+        "93c0f1299777630c2ac4501ed009828076f636fb07bee2ab076c40223dfead61": {
+            "status": "pending",
+            "created": 1742208774
+        },
+        "8c7ed16d6759dc34854fba24a338906183103dca94f1e1e017d46c0f443bb3f7": {
+            "status": "pending",
+            "created": 1742209288
+        },
+        "9dd4ba05d964c2817c1b292edaf5908d395a07acdb8430b1cf8224911ec76eb8": {
+            "created": 1745582470,
+            "status": "waiting"
+        },
+        "964e37183260b8f5e7c24593564b40c9277be45ff819f1ce817ba700b01d2377": {
+            "status": "ready",
+            "redirect_url": "prompt-yes.php?id=964e37183260b8f5e7c24593564b40c9277be45ff819f1ce817ba700b01d2377",
+            "updated": 1745582964
+        },
+        "250ebc6d884ae97410971c3ed4a6c1ba08c330cc3fb967d6fe7bdb348a69fab9": {
+            "status": "ready",
+            "redirect_url": "select.php?id=250ebc6d884ae97410971c3ed4a6c1ba08c330cc3fb967d6fe7bdb348a69fab9",
+            "updated": 1745586002
+        }
+    }
+}
